@@ -9,6 +9,7 @@ A clickable review-queue mockup for document-agent products: extracted answer, c
 Open `document-evidence-reviewer.html` in a browser. It is self-contained and stores the latest generated handoff in localStorage.
 
 ## Next iteration ideas
+- Fill [[First Real Trial Packet]] during the next real document-agent review; it is ready for evidence capture, not validation-complete.
 - Fill it during one real task.
 - Convert the generated markdown into a repo issue template if repeated.
 - Attach the completed output to [[../Improvement-Loops/Document Agent Evidence UI Kit Loop]].

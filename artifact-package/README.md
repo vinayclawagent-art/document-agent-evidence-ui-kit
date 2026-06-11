@@ -24,6 +24,7 @@ Extend UI exposes the missing product layer for document agents: source-highligh
 ## Generated artifacts
 - Prototype: [[../Prototypes/Document Agent Evidence UI Kit/document-evidence-reviewer.html|document-evidence-reviewer.html]]
 - Prototype README: [[../Prototypes/Document Agent Evidence UI Kit/README|README]]
+- First real trial packet: [[../Prototypes/Document Agent Evidence UI Kit/First Real Trial Packet|First Real Trial Packet]]
 - Infographic: [[../Infographics/Document Agent Evidence UI Kit/document-agent-evidence-loop.svg|document-agent-evidence-loop.svg]]
 - Improvement loop: [[../Improvement-Loops/Document Agent Evidence UI Kit Loop|Document Agent Evidence UI Kit Loop]]
 
@@ -40,9 +41,10 @@ A one-screen SVG that explains the workflow from source signal to operational ar
 No promoted skill yet; this is primarily a product/UI kit until Vinay runs a real document-agent build.
 
 ## Improvement backlog
-- Run one real VinClawLabs/Mission Control trial and attach evidence.
+- Fill [[../Prototypes/Document Agent Evidence UI Kit/First Real Trial Packet|First Real Trial Packet]] during one real document-agent review and attach evidence.
 - Add a filled example after the first live use.
 - Decide whether to promote any skill draft after the second repeat.
 
 ## Change log
+- 2026-06-11: Added a fillable first real trial packet so the next document-agent review has an evidence trace, operator scoring table, and promote / pilot-only / iterate / hold gate.
 - 2026-06-11: Created package README, prototype, infographic, isolated GitHub repo mirror, and improvement loop.

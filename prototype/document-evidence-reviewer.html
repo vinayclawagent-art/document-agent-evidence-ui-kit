@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Document Evidence Reviewer</title><style>
+:root{color-scheme:dark;--bg:#08111f;--panel:#101b2d;--ink:#e8f0ff;--muted:#99a8c2;--line:#263752;--hot:#7dd3fc;--ok:#86efac;--warn:#fde68a}*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(circle at top left,#17345c,#08111f 42%,#050914);color:var(--ink)}main{max-width:1120px;margin:0 auto;padding:24px}.hero{display:grid;gap:12px;margin:12px 0 22px}.eyebrow{color:var(--hot);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12px}h1{font-size:clamp(32px,7vw,68px);line-height:.95;margin:0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.card,section{background:rgba(16,27,45,.84);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 20px 60px rgba(0,0,0,.22)}label{display:grid;gap:6px;margin:10px 0;color:var(--muted);font-size:13px}input,textarea,select{width:100%;border:1px solid var(--line);border-radius:14px;background:#07101f;color:var(--ink);padding:12px;font:inherit}textarea{min-height:90px}button{border:0;border-radius:999px;background:linear-gradient(135deg,var(--hot),#a78bfa);color:#06111f;font-weight:800;padding:12px 16px;cursor:pointer}.pill{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:6px 10px;color:var(--muted);margin:4px 4px 0 0}.out{white-space:pre-wrap;background:#030711;border-radius:16px;padding:14px;border:1px solid var(--line);min-height:220px}.small{color:var(--muted);font-size:13px}a{color:var(--hot)}
+</style></head><body><main><div class='hero'><div class='eyebrow'>X Artifact Factory · 2026-06-11</div><h1>Document Evidence Reviewer</h1><p class='small'>Source: <a href='https://x.com/kushalbyatnal/status/2064369696187502732'>Extend UI Components for Document Agents</a>. This is a dependency-free prototype; fill fields, generate markdown, paste into an agent run.</p><div><span class='pill'>score 9/10</span><span class='pill'>repo-ready</span><span class='pill'>evidence-first</span></div></div><div class='grid'><section><h2>Configure</h2>
+<label>Document workflow<textarea id="goal">Review a contract/invoice/application where an agent extracts key fields and must show source evidence.</textarea></label>
+<label>Claim / extracted answer<textarea id="answer">Payment term: Net 30 after invoice receipt.</textarea></label>
+<label>Source citation<textarea id="source">Page 4, clause 2.1 — highlighted bounding box from the original document.</textarea></label>
+<label>Operator decision<select id="decision"><option>approve with evidence</option><option>request human review</option><option>reject extraction</option></select></label>
+<button onclick='gen()'>Generate handoff</button></section><section><h2>Copyable output</h2><div id='out' class='out'></div></section></div></main><script>function v(id){return document.getElementById(id).value.trim()}function gen(){const out=document.getElementById('out');const md=`# Document Agent Evidence Review
+
+Workflow: ${v('goal')}
+
+Claim: ${v('answer')}
+
+Source span: ${v('source')}
+
+Decision: ${v('decision')}
+
+## Product requirements
+- Every answer links to visible source spans.
+- Operator can approve, reject, or request review.
+- Evidence survives export into CRM/ticket/workpaper.`;out.textContent=md;localStorage.setItem('x_factory_document-agent-evidence-ui-kit',out.textContent)}gen();</script></body></html>

@@ -7,7 +7,7 @@ github_repo: "https://github.com/vinayclawagent-art/document-agent-evidence-ui-k
 score: 9
 artifact_tracks: [prototype, infographic]
 improvement_cadence: nightly
-last_improved: 2026-06-11
+last_improved: 2026-06-16
 tags: [artifact-package, x-intel, document-agents, evidence-ui]
 ---
 
@@ -25,6 +25,7 @@ Extend UI exposes the missing product layer for document agents: source-highligh
 - Prototype: [[../Prototypes/Document Agent Evidence UI Kit/document-evidence-reviewer.html|document-evidence-reviewer.html]]
 - Prototype README: [[../Prototypes/Document Agent Evidence UI Kit/README|README]]
 - First real trial packet: [[../Prototypes/Document Agent Evidence UI Kit/First Real Trial Packet|First Real Trial Packet]]
+- Promotion decision card: [[../Prototypes/Document Agent Evidence UI Kit/Promotion Decision Card|Promotion Decision Card]]
 - Infographic: [[../Infographics/Document Agent Evidence UI Kit/document-agent-evidence-loop.svg|document-agent-evidence-loop.svg]]
 - Improvement loop: [[../Improvement-Loops/Document Agent Evidence UI Kit Loop|Document Agent Evidence UI Kit Loop]]
 
@@ -42,9 +43,11 @@ No promoted skill yet; this is primarily a product/UI kit until Vinay runs a rea
 
 ## Improvement backlog
 - Fill [[../Prototypes/Document Agent Evidence UI Kit/First Real Trial Packet|First Real Trial Packet]] during one real document-agent review and attach evidence.
+- Complete [[../Prototypes/Document Agent Evidence UI Kit/Promotion Decision Card|Promotion Decision Card]] after evidence is attached, before promoting or patching claims.
 - Add a filled example after the first live use.
 - Decide whether to promote any skill draft after the second repeat.
 
 ## Change log
+- 2026-06-16: Added a fillable promotion decision card so the first document-agent review has an explicit promote / pilot-only / iterate / hold gate before any README, prototype, or skill claim changes.
 - 2026-06-11: Added a fillable first real trial packet so the next document-agent review has an evidence trace, operator scoring table, and promote / pilot-only / iterate / hold gate.
 - 2026-06-11: Created package README, prototype, infographic, isolated GitHub repo mirror, and improvement loop.
